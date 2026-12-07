@@ -1,0 +1,24 @@
+# Build and packaging outputs
+dist/
+build/
+*.spec.bak
+
+# Local workspace artifacts
+backups/
+shots/
+packed-*/
+manifests/
+*.log
+*.pid
+*.exit
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local runtime/state directories
+.heylisten-get/
+.heylisten-parts/
